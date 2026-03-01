@@ -70,7 +70,7 @@
 		"cosmiconfig": "^9.0.0",
 		"execa": "^9.6.0",
 		"get-folder-size": "^5.0.0",
-		"glob": "^11.0.3",
+		"glob": "^13.0.6",
 		"ora": "^9.0.0",
 		"pretty-bytes": "^7.1.0",
 		"prompts": "^2.4.2",
